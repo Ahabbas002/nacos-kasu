@@ -101,7 +101,7 @@ function NavBar() {
                         <button
                           key={item.path}
                           onClick={() => handleAboutSelect(item.path)}
-                          className="w-full text-left px-4 py-3 text-white hover:bg-green-50 hover:text-green-800 text-sm font-medium transition-colors flex items-center"
+                          className="w-full text-left px-4 py-3 text-green-700 hover:bg-green-50 hover:text-green-800 text-sm font-medium transition-colors flex items-center"
                         >
                           <span className="mr-3 text-green-700">{item.icon}</span>
                           {item.label}
